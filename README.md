@@ -3,7 +3,7 @@
 A Persian, mobile-first cheque management web app built with React, TypeScript, Tailwind CSS, and Supabase. It helps users manage cheques, track Jalali due dates, and review reminder notifications.
 
 **Current version:** `2.0.0`  
-**Live app:** https://check-reminder-y17h.vercel.app/  
+**Live app:** https://checkreminder.ir  
 **Repository:** https://github.com/mmdmahdiniazi/check-reminder
 
 ## Features
